@@ -30,9 +30,9 @@ Instrucciones de uso:
 6. Abrir el archivo .pbix para visualizar el dashboard en Power BI Desktop.
 
 
-Dashboard interactivo:
+###Dashboard interactivo:
 
-El dashboard interactivo en Power BI sintetiza visualmente el comportamiento de compra, permitiendo filtrar datos por centro comercial, categoría de producto o método de pago. A través de gráficos dinámicos, se evidencian las diferencias de recaudación y el flujo de ventas mensual. Este recurso facilita la toma de decisiones al exponer claramente qué tiendas y productos dominan el mercado minorista
+El dashboard interactivo en Power BI sintetiza visualmente el comportamiento de compra, permitiendo filtrar datos por centro comercial, categoría de producto o método de pago. A través de gráficos dinámicos, se evidencian las diferencias de recaudación y el flujo de ventas mensual. Este recurso facilita la toma de decisiones al exponer claramente qué tiendas y productos dominan el mercado minorista.
 
 
 Resultados Principales:
