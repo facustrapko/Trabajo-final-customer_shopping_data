@@ -4,7 +4,7 @@
 Strapko Facundo -
 Olivero Alejandro
 
-Cohorte 186376 _Curso de Herramientas básicas para el Análisis de Datos_
+Cohorte 186376 -  _Curso de Herramientas básicas para el Análisis de Datos_
 
 
 Este proyecto analiza el comportamiento de compra de los consumidores en distintos shopping de Estambul a partir de un conjunto de datos de transacciones minoristas. 
