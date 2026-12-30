@@ -2,6 +2,7 @@
 
 Autores:
 Strapko Facundo
+
 Olivero Alejandro
 
 Este proyecto analiza el comportamiento de compra de los consumidores en distintos shopping de Estambul a partir de un conjunto de datos de transacciones minoristas. 
