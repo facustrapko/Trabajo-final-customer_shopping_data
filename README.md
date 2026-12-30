@@ -4,6 +4,8 @@
 Strapko Facundo -
 Olivero Alejandro
 
+Curso de Herramientas básicas para el Análisis de Datos
+
 Este proyecto analiza el comportamiento de compra de los consumidores en distintos shopping de Estambul a partir de un conjunto de datos de transacciones minoristas. 
 
 ### Fuente:
