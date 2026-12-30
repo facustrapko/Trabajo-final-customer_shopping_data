@@ -4,6 +4,8 @@
 Strapko Facundo -
 Olivero Alejandro
 
+Cohorte 186376
+
 _Curso de Herramientas básicas para el Análisis de Datos_
 
 
